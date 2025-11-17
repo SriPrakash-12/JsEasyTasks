@@ -1,0 +1,74 @@
+/* General page layout */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: black;
+  color: #fff;
+  text-align: center;
+  padding: 30px;
+  margin: 0;
+}
+
+/* Section box for each task */
+section {
+  background: rgba(255, 255, 255, 0.15);
+  margin: 20px auto;
+  padding: 25px;
+  width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Headings */
+h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Input styling */
+input {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  width: 250px;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.2);
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  background-color: #fff;
+  color: gray;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-left: 10px;
+}
+
+button:hover {
+  background-color: black;
+  color:white;
+  transform: scale(1.05);
+}
+
+/* Results text */
+h3, h1, h2, div {
+  margin-top: 10px;
+}
+
+/* List for occurrences */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  font-size: 18px;
+  margin: 5px 0;
+}
